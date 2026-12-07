@@ -170,7 +170,8 @@ def get_chrom_lengths(path, ref_chroms=None):
         return bam_chroms
 
     # Get chroms & lengths for a FASTA file
-    if path.endswith(".fasta") or path.endswith(".fa"):
+    # Note: potentially needs to be altered for different fasta file formats (including fna, fas, faa, ffn, frn, and mpfa
+    if path.endswith(".fasta") or path.endswith(".fa") or path.endswith(".fna"):
         with FastaFile(path) as fasta:
             fasta_chroms = dict(zip(fasta.references, fasta.lengths))
 
