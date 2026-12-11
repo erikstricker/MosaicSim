@@ -1,6 +1,7 @@
 # TweakVar: Simulation of Mosaic Variants in Empirical Sequencing Data
 
-**Hackathon team: Lead: Erik Stricker, Fritz Sedlazeck - Developers: Erik Stricker, Xinchang Zheng, Michal Izydorczyk, Chi-Lam Poon, Philippe Sanio, Farhang Jaryani, Joyjit Daw, Divya Kalra, Adam Alexander**  
+**Lead: Erik Stricker**  
+**Hackathon team: Fritz Sedlazeck - Developers: Erik Stricker, Xinchang Zheng, Michal Izydorczyk, Chi-Lam Poon, Philippe Sanio, Farhang Jaryani, Joyjit Daw, Divya Kalra, Adam Alexander**  
 **Student Researchers: David Gosch, Stiven Traore**  
 **Writers: Erik Stricker, Sontosh Deb**  
 
